@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosmic Explorations - Discover the Universe</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">🌌 Cosmic Explorations</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#facts">Facts</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to the Cosmos</h1>
+            <p>Embark on a journey through space and time, exploring the wonders of our universe</p>
+            <button class="cta-button" onclick="scrollToSection('facts')">Explore Now</button>
+        </div>
+        <div class="stars"></div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Our Mission</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Cosmic Explorations is dedicated to bringing the mysteries of space closer to Earth. We believe that understanding our universe is key to understanding ourselves.</p>
+                    <p>Our mission is to inspire curiosity, foster scientific literacy, and share the breathtaking beauty of the cosmos with people around the world.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat">
+                        <div class="stat-number">8</div>
+                        <div class="stat-label">Planets</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">100+</div>
+                        <div class="stat-label">Moons</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">∞</div>
+                        <div class="stat-label">Possibilities</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="facts" class="facts">
+        <div class="container">
+            <h2>Amazing Space Facts</h2>
+            <div class="facts-grid">
+                <div class="fact-card">
+                    <div class="fact-icon">🌍</div>
+                    <h3>Earth's Rotation</h3>
+                    <p>Earth rotates at approximately 1,000 miles per hour at the equator, but you don't feel it because of the constant motion and gravity.</p>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-icon">☀️</div>
+                    <h3>Solar Energy</h3>
+                    <p>The Sun produces enough energy in one second to power the entire Earth for 500,000 years!</p>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-icon">🌙</div>
+                    <h3>Moon Distance</h3>
+                    <p>The Moon is slowly drifting away from Earth at a rate of 3.8 cm per year. In about 50 billion years, it will take 47 days to orbit Earth instead of 27.3.</p>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-icon">⭐</div>
+                    <h3>Star Count</h3>
+                    <p>There are more stars in the universe than grains of sand on all the beaches on Earth combined.</p>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-icon">🪐</div>
+                    <h3>Saturn's Rings</h3>
+                    <p>Saturn's rings are made mostly of ice particles and rocky debris, and they're only about 30 feet thick in some places!</p>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-icon">🌌</div>
+                    <h3>Galaxy Count</h3>
+                    <p>Scientists estimate there are between 100-200 billion galaxies in the observable universe, each containing billions of stars.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2>Cosmic Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <div class="gallery-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <span>Nebula</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <span>Galaxy</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <span>Star Cluster</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                        <span>Planet</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                        <span>Aurora</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);">
+                        <span>Black Hole</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get in Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Connect With Us</h3>
+                    <p>Have questions about space? Want to learn more? We'd love to hear from you!</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <strong>Email:</strong> contact@cosmicexplorations.com
+                        </div>
+                        <div class="contact-item">
+                            <strong>Phone:</strong> +1 (555) 123-4567
+                        </div>
+                        <div class="contact-item">
+                            <strong>Address:</strong> 123 Space Avenue, Cosmos City, Universe 12345
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" onsubmit="handleSubmit(event)">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="submit-button">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Cosmic Explorations. All rights reserved. | Made with ❤️ for space enthusiasts</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
